@@ -9,7 +9,8 @@ function App() {
 
   function generateAllNewDice() {
     return new Array(10).fill(0).map(() => ({
-      value: Math.ceil(Math.random() * 6),
+      value: Math.floor(Math.random() * 6 + 1),
+      // value: 1,
       isHeld: false,
       id: nanoid(),
     }));
@@ -59,6 +60,14 @@ function App() {
         </p>
       </div>
       <div className="dice-container">{diceElements}</div>
+      <div className="message">
+        {gameWon && (
+          <p>
+            🎉 Congratulations! You’ve won the game! Click New Game to play
+            again. <hr />
+          </p>
+        )}
+      </div>
       <button className="roll-dice" onClick={rollDice}>
         {gameWon ? "New Game" : "Roll"}
       </button>
