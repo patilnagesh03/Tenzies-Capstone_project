@@ -97,3 +97,24 @@ button.roll-dice {
   margin: 15px;
   color: #4b0082; /* Indigo tone to fit your button color */
 }
+
+.timer {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #333;              /* White text (change if background is light) */
+  background-color: #f3f3f3;   /* Dark background */
+  padding: 8px 16px;
+  border-radius: 8px;
+  display: inline-block;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  letter-spacing: 1px;
+  text-align: center;
+  margin: 10px 0;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.timer:hover {
+  transform: scale(1.05);
+  background-color: #131314;
+  color: white;
+}
